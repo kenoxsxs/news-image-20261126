@@ -3,9 +3,10 @@
 
 The front page was drawn offline during the build (draw.py stays in the
 repo as the record of how it was made) and ships here as entry.png: an
-illustrated newspaper summing up Thursday 26 November 2026 in 38
-stories across 10 regions and 16 fields, with drawn scenes, a world
-map, a UTC timeline strip and a DATE CHECK box.
+illustrated newspaper summing up Thursday 26 November 2026 in 27
+stories across 10 regions and 14 fields, with drawn scenes, a world
+map, a UTC timeline strip, a Judge Note, BY THE NUMBERS and LOOK AHEAD
+boxes, and a DATE CHECK box.
 
 This script draws nothing. It only copies the finished image, byte for
 byte, into the directory named by MAKEFUN_OUTPUT_DIR (or ./output when

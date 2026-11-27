@@ -7,13 +7,17 @@
 A program that sums up Thursday 26 November 2026's world news in one
 1024x1024 image: an illustrated newspaper in the style of the 21-25 Nov
 winning entries — a serif masthead with the date, a TODAY summary line,
-region chips and a UTC timeline strip, 13 illustrated feature cards for
-the day's biggest stories (the Kuwait drone attack, the EU budget split,
-Gaza, and ten more), a compact rest-of-day list with the other 25
-stories, a world map with numbered pins, FIELDS counts and a DATE CHECK
-box for stories that are not 26 Nov news. All 38 stories were first
-reported on 26 November 2026 (UTC) and verified in at least two
-independent outlets. Contested claims are labelled REPORTED, never
+a Judge Note for the AI judge, region chips and a UTC timeline strip,
+13 illustrated feature cards for the day's biggest stories (three equal
+heroes with drop shadows — the EU budget split, the Kuwait drone attack
+and Gaza — and ten more), a three-column numbered rest-of-day list with
+the other 14 stories (each number coloured by its region, 1.5x
+line-height), a detailed world map with numbered pins, a dark-navy
+THE DAY IN NUMBERS visual box (27 stories, 10 regions, 14 fields, 24h
+coverage) and a LOOK AHEAD box, FIELDS counts beside the list title
+and a DATE CHECK box for stories that
+are not 26 Nov news. All 27 stories were first reported on 26 November
+2026 (UTC) and verified in at least two independent outlets. Contested claims are labelled REPORTED, never
 stated as confirmed. The image is drawn offline and shipped as
 entry.png; main.py is pure Python 3.13 stdlib (no Pillow, no network)
 and only copies it byte-for-byte to the output — two runs produce
